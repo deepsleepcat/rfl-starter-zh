@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "rfl-starter-example",
+  "version": "1.0.0",
+  "name": "RFL Starter Example",
+  "environment": "client",
+  "entrypoints": {
+    "rusted_fabric_loader:before_game": ["starter.ExampleMod"]
+  },
+  "depends": {
+    "rusted_fabric_api": "0.3.28"
+  }
+}
